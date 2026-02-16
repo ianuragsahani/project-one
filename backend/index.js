@@ -12,7 +12,7 @@ app.use(express.json());
 app.use(cors());
 
 // Database connection with MongoDB
-mongoose.connect("mongodb+srv://anuragdev:ANURAGDEV@cluster0.2qchq2v.mongodb.net/e-commerce");
+mongoose.connect("mongodb+srv://anuragpro:anurag2002@cluster0.2qchq2v.mongodb.net/?appName=Ecommerce");
 
 // API Creation
 app.get("/",(req,res)=>{
